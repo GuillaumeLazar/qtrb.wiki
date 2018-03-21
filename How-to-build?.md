@@ -19,4 +19,4 @@ chmod u+x sysroot-relativelinks.py
 ./sysroot-relativelinks.py sysroot
 ```
 
-5. Then you can use the scripts concerning mount/configure/build etc
+5. Then you can use the scripts concerning mount / configure / build / etc
