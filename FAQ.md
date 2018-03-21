@@ -7,7 +7,6 @@ sudo sed -i '/./s/^/#/g' $SYSROOT/etc/ld.so.preload
 Your sysroot is not well mounted on your desktop!
 
 ### What is the config summary of the last release?
-## config summary
 ```
 Building on: linux-g++ (x86_64, CPU features: mmx sse sse2)
 Building for: devices/linux-rasp-pi3-g++ (arm, CPU features: neon)
