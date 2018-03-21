@@ -1,7 +1,7 @@
 This is the easier way to use QTRB. You will download and install an existing package (precomplied binaries).
 
 ## Requirements
- * 64-bit Linux host computer with 12 GB disk space available
+ * 64-bit Linux host computer with 10 GB disk space available
  * Raspberry Pi 3
  * 8 GB sdcard
 
