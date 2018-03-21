@@ -1,6 +1,4 @@
-# How to use a QTRB Release package (precomplied binaries)? 
-
-This is the easier way to use QTRB. You will download an existing package.
+This is the easier way to use QTRB. You will download and install an existing package (precomplied binaries).
 
 ## Requirements
  * 64-bit Linux host computer with 12 GB disk space available
