@@ -3,7 +3,10 @@ Check the [issue #1](https://github.com/GuillaumeLazar/qtrb/issues/1)
 ```bash
 sudo sed -i '/./s/^/#/g' $SYSROOT/etc/ld.so.preload
 ```
-### How to fix *cannot find crt1.o: No such file or directory / cannot find -lGLESv2 during the compilation*?
+### How to fix *cannot find crt1.o: No such file or directory* during the compilation?
+Your sysroot is not well mounted on your desktop!
+
+### How to fix *cannot find -lGLESv2* during the compilation?
 Your sysroot is not well mounted on your desktop!
 
 ### What is the config summary of the last release?
