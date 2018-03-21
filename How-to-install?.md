@@ -9,9 +9,9 @@ This is the easier way to use QTRB. You will download an existing package.
 
 ## Download 
 1. Download the qtrb release files from the Release page (e.g: v0.1):
-  * qtrb_host_v0.1.zip (22 MB): x64 Qt tools  (moc, rcc, qmake, ...) for rpi3
-  * qtrb_sysroot_v0.1.zip (1.8 GB): rpi3 OS and cross-compilation sysroot
-  * qtrb_device_v0.1.zip (82 MB): Qt include and ARM libs (libQt5Core.so, libQt5Gui.so, ...) for rpi3 (optional)
+  * **qtrb_host_v0.1.zip** (22 MB): _x64 Qt tools  (moc, rcc, qmake, ...) for rpi3_
+  * **qtrb_sysroot_v0.1.zip** (1.8 GB): _rpi3 OS and cross-compilation sysroot_
+  * **qtrb_device_v0.1.zip** (82 MB): _Qt includes and ARM libs (libQt5Core.so, ...) (optional)_
 
 2. Prepare your host computer:
 ```bash
